@@ -89,8 +89,6 @@ identical cooling requirements and saturation temperatures.
 | Relative compressor displacement | 1.000 | 1.146 | +14.58% |
 | Expansion valve outlet quality | 0.329 | 0.396 | +20.32% |
 
-The following images show the thermodynamic calculations, property table interpolations, and performance analysis used to evaluate the conversion from R-134a to R-1234yf.
-
 
 
 
