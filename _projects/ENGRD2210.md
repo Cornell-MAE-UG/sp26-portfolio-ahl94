@@ -5,9 +5,9 @@ description: Thermodynamics Project
 image: /assets/images/spaceship-design.jpg
 ---
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/IMG_6400.jpg" width="700">
-</p>
+<img src="{{ '/assets/images/IMG_6400.jpg' | relative_url }}" width="700">
+
+<img src="{{ '/assets/images/IMG_6401.jpg' | relative_url }}" width="700">
 
 
 ## R-1234yf Thermodynamic State Table
