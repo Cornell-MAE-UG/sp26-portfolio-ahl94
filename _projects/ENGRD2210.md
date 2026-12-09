@@ -22,7 +22,32 @@ mass flow rates, compressor power, cooling efficiency,
 and the component modifications required to maintain
 the original cooling capacity.
 
-## R-1234yf Thermodynamic State Table
+## System Assumptions
+
+- Steady-state operation.
+- Negligible pressure losses throughout the system.
+- Saturated vapor enters the compressor.
+- Saturated liquid leaves the condenser.
+- Isenthalpic expansion through the expansion valve.
+- Compressor isentropic efficiency of 75%.
+- Negligible changes in kinetic and potential energy.
+
+## Part A: Operating Pressures
+
+The evaporator and condenser pressures were determined
+using the R-1234yf saturation property tables at the
+specified operating temperatures. These pressures were
+then used to calculate the compressor pressure ratio.
+
+<img src="{{ '/assets/images/IMG_6400.jpg' | relative_url }}" width="700">
+
+## Part B: Thermodynamic States
+
+The thermodynamic properties at each state were determined
+using the supplied R-1234yf property tables. The ideal
+compressor discharge state was determined by assuming
+isentropic compression, while the actual discharge state
+was calculated using the specified compressor efficiency.
 
 | State | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Phase |
 |---|---:|---:|---:|---|
@@ -32,8 +57,21 @@ the original cooling capacity.
 | 3 | 13.023 | 50 | 269.85 | Saturated liquid |
 | 4 | 3.731 | 5 | 269.85 | Saturated mixture |
 
+## Part C: System Performance
 
-## R-134a vs. R-1234yf Performance Comparison
+Using the thermodynamic properties determined in Part B,
+the refrigeration effect, required refrigerant mass flow
+rate, compressor power, cooling coefficient of performance,
+condenser heat-rejection rate, and compressor inlet
+volumetric flow rate were calculated.
+
+<img src="{{ '/assets/images/IMG_6401.jpg' | relative_url }}" width="700">
+
+## Part D: Refrigerant Conversion Evaluation
+
+The performance of the redesigned R-1234yf system was
+compared against the original R-134a system under
+identical cooling requirements and saturation temperatures.
 
 | Quantity | R-134a | R-1234yf | Percent Change |
 |---|---:|---:|---:|
@@ -54,6 +92,6 @@ the original cooling capacity.
 The following images show the thermodynamic calculations, property table interpolations, and performance analysis used to evaluate the conversion from R-134a to R-1234yf.
 
 
-<img src="{{ '/assets/images/IMG_6400.jpg' | relative_url }}" width="700">
 
-<img src="{{ '/assets/images/IMG_6401.jpg' | relative_url }}" width="700">
+
+
