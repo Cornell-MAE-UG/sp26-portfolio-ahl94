@@ -5,10 +5,22 @@ description: Thermodynamics Project
 image: /assets/images/spaceship-design.jpg
 ---
 
-<img src="{{ '/assets/images/IMG_6400.jpg' | relative_url }}" width="700">
+## Project Objective
 
-<img src="{{ '/assets/images/IMG_6401.jpg' | relative_url }}" width="700">
 
+The objective of this project is to evaluate the
+thermodynamic performance of an automobile air-conditioning
+system when converting from R-134a to R-1234yf.
+
+The redesigned system must maintain a cooling capacity of
+6.50 kW, an evaporator temperature of 5°C, and a condenser
+temperature of 50°C. The compressor isentropic efficiency
+is assumed to remain constant at 75%.
+
+The analysis compares operating pressures, refrigerant
+mass flow rates, compressor power, cooling efficiency,
+and the component modifications required to maintain
+the original cooling capacity.
 
 ## R-1234yf Thermodynamic State Table
 
@@ -39,7 +51,9 @@ image: /assets/images/spaceship-design.jpg
 | Relative compressor displacement | 1.000 | 1.146 | +14.58% |
 | Expansion valve outlet quality | 0.329 | 0.396 | +20.32% |
 
+The following images show the thermodynamic calculations, property table interpolations, and performance analysis used to evaluate the conversion from R-134a to R-1234yf.
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+<img src="{{ '/assets/images/IMG_6400.jpg' | relative_url }}" width="700">
+
+<img src="{{ '/assets/images/IMG_6401.jpg' | relative_url }}" width="700">
