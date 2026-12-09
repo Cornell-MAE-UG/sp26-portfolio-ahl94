@@ -5,6 +5,11 @@ description: Thermodynamics Project
 image: /assets/images/spaceship-design.jpg
 ---
 
+<p align="center">
+  <img src="{{ site.baseurl }}/assets/images/IMG_6400.jpg" width="700">
+</p>
+
+
 ## R-1234yf Thermodynamic State Table
 
 | State | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Phase |
@@ -34,9 +39,6 @@ image: /assets/images/spaceship-design.jpg
 | Relative compressor displacement | 1.000 | 1.146 | +14.58% |
 | Expansion valve outlet quality | 0.329 | 0.396 | +20.32% |
 
-<p align="center">
-  <img src="{{ site.baseurl }}/assets/images/IMG_6400.jpg" width="700">
-</p>
 
 In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
