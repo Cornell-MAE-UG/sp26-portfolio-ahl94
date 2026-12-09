@@ -2,7 +2,7 @@
 layout: project
 title: Automobile Air Conditioning
 description: Thermodynamics Project
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/images.jpg
 ---
 
 ## Project Objective
