@@ -5,6 +5,34 @@ description: Thermodynamics Project
 image: /assets/images/spaceship-design.jpg
 ---
 
+## R-1234yf Thermodynamic State Table
+
+| State | Pressure (bar) | Temperature (°C) | Enthalpy (kJ/kg) | Phase |
+|---|---:|---:|---:|---|
+| 1 | 3.731 | 5 | 366.52 | Saturated vapor |
+| 2s | 13.023 | 50 | 388.59 | Saturated mixture |
+| 2 | 13.023 | 53.16 | 395.94 | Superheated vapor |
+| 3 | 13.023 | 50 | 269.85 | Saturated liquid |
+| 4 | 3.731 | 5 | 269.85 | Saturated mixture |
+
+
+## R-134a vs. R-1234yf Performance Comparison
+
+| Quantity | R-134a | R-1234yf | Percent Change |
+|---|---:|---:|---:|
+| Cooling capacity (kW) | 6.50 | 6.50 | 0.00% |
+| Evaporator pressure (bar) | 3.626 | 3.731 | +2.89% |
+| Condenser pressure (bar) | 13.189 | 13.023 | -1.26% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.18% |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.65% |
+| Compressor discharge enthalpy (kJ/kg) | 286.22 | 395.94 | N/A |
+| Compressor power (kW) | 1.790 | 1.978 | +10.52% |
+| Cooling COP | 3.630 | 3.285 | -9.49% |
+| Condenser heat rejection (kW) | 8.290 | 8.478 | +2.27% |
+| Compressor inlet volume flow (m³/h) | 10.190 | 11.676 | +14.58% |
+| Compressor pressure ratio | 3.640 | 3.491 | -4.10% |
+| Relative compressor displacement | 1.000 | 1.146 | +14.58% |
+| Expansion valve outlet quality | 0.329 | 0.396 | +20.32% |
 
 ![Calculations]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
 
