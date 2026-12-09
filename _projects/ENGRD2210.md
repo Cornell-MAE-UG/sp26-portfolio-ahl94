@@ -57,6 +57,18 @@ was calculated using the specified compressor efficiency.
 | 3 | 13.023 | 50 | 269.85 | Saturated liquid |
 | 4 | 3.731 | 5 | 269.85 | Saturated mixture |
 
+| Property | Value |
+|---|---:|
+| Compressor inlet entropy (kJ/kg·K) | 1.5987 |
+| Isentropic discharge entropy (kJ/kg·K) | 1.5987 |
+| Compressor inlet specific volume (m³/kg) | 0.048235 |
+| Isentropic discharge quality | 0.9722 |
+| Expansion valve outlet quality | 0.3959 |
+
+The isentropic compressor discharge state lies inside
+the saturation dome, while the actual compressor
+discharge state is superheated vapor.
+
 ## Part C: System Performance
 
 Using the thermodynamic properties determined in Part B,
@@ -89,7 +101,15 @@ identical cooling requirements and saturation temperatures.
 | Relative compressor displacement | 1.000 | 1.146 | +14.58% |
 | Expansion valve outlet quality | 0.329 | 0.396 | +20.32% |
 
+## Part E: Engineering Discussion on potential Changes
 
+Although the cooling capacity and operating temperatures remain unchanged, the conversion from R-134a to R-1234yf requires several changes to the air-conditioning system.
+
+The refrigeration effect decreases by 25.18%, requiring a 33.65% increase in refrigerant mass flow rate. Thus, the compressor inlet volumetric flow rate increases by 14.58%. Assuming constant rotational speed and volumetric efficiency, the compressor displacement must also increase by 14.58%.
+
+Additionally, compressor power increases by 10.52%, resulting in a 9.49% decrease in cooling COP and a 2.27% increase in condenser heat rejection.
+
+The expansion valve may also require recalibration or redesign to accommodate the increased mass flow rate, different operating pressures, and increased vapor quality at the evaporator inlet.
 
 
 
